@@ -222,6 +222,7 @@ class Trainer:
             weight_mask = None
 
         input_ids = input_ids[:, :-1]
+        attention_mask = attention_mask[:, :-1]  # Slice attention_mask to match input_ids
 
         kwargs = {
             k: v
